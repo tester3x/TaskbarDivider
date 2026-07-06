@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- WinExe = Windows subsystem, so no console window flashes on launch -->
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+
+    <AssemblyName>TaskbarDivider</AssemblyName>
+    <RootNamespace>TaskbarDivider</RootNamespace>
+    <ApplicationIcon>taskbardivider.ico</ApplicationIcon>
+
+    <!-- single-file, self-contained -->
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+
+    <!-- trim it down; there's nothing to trim away that we use -->
+    <PublishTrimmed>true</PublishTrimmed>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <UseSystemResourceKeys>true</UseSystemResourceKeys>
+
+    <DebugType>none</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- taskbar/shell metadata -->
+    <Product>TaskbarDivider</Product>
+    <AssemblyTitle>TaskbarDivider</AssemblyTitle>
+    <Description>A pinnable taskbar divider. The icon is the product.</Description>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+</Project>
